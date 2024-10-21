@@ -1,1 +1,1 @@
-## You can find the wiki here: https://docs.artillex-studios.com/axplayerwarp.html
+## You can find the wiki here: https://docs.artillex-studios.com/axplayerwarps.html
